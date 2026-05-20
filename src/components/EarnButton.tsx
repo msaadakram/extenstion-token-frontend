@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:3000";
+// This component is for the extension popup (not the Vercel frontend)
 
 interface EarnButtonProps {
   userId: string;
